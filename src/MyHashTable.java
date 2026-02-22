@@ -5,7 +5,7 @@ public class MyHashTable<T extends Comparable<T>> {
 
     public MyHashTable() {
         this.capacity = 701;
-        this.body = (MyTree<T>[])new MyTree[capacity];
+        this.body = new MyTree[capacity];
         this.size = 0;
     }
     public MyHashTable(int capacity) {
@@ -13,7 +13,7 @@ public class MyHashTable<T extends Comparable<T>> {
             throw new IllegalArgumentException("capacity need to be > 0");
         }
         this.capacity = capacity;
-        this.body = (MyTree<T>[])new MyTree[capacity];
+        this.body = new MyTree[capacity];
         this.size = 0;
     }
     private int index(T item){
